@@ -25,6 +25,7 @@ After adding the bot, you can configure the caps lock threshold and grace period
 
 ### Requirements
 
+- Node.js 22.22.2+, 24.15.0+, or 26+ (for self-hosting)
 - A Discord server
 - Administrative permissions to add and configure the bot
 
@@ -40,6 +41,8 @@ After adding the bot, you can configure the caps lock threshold and grace period
     ```bash
     npm install
     ```
+
+    If the SQLite prebuilt binary is incompatible with your system, install Python, make, and a C++ compiler, then run `npm_config_build_from_source=true npm install`.
 
 3. **Configure Environment Variables:**
     Create a `.env` file in the root directory and add your Discord bot token:
